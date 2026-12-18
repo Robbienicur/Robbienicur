@@ -1,6 +1,6 @@
 # Hey, I'm Robbie 👋
 
-I'm a **Computer Systems Engineering** student at **UDLAP** (Universidad de las Américas Puebla). I enjoy building mobile apps, exploring different technologies, and finding creative solutions to real-world problems.
+I'm a **Junior (6th semester)** in **Computer Systems Engineering** at **UDLAP** (Universidad de las Américas Puebla). I enjoy building mobile apps, exploring different technologies, and finding creative solutions to real-world problems.
 
 📍 From Tehuacán, Puebla, Mexico
 
@@ -16,16 +16,9 @@ I'm a **Computer Systems Engineering** student at **UDLAP** (Universidad de las 
 
 > Also exploring **Artificial Intelligence** and **Cybersecurity**
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Robbienicur&show_icons=true&theme=default&hide_border=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Robbienicur&layout=compact&theme=default&hide_border=true" height="170" />
-</div>
-
 ## 🌐 Languages
 
-🇲🇽 Spanish (Native) | 🇺🇸 English (C1)
+🇲🇽 Spanish (Native) | 🇺🇸 English (Fluent)
 
 ---
 
